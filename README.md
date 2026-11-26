@@ -16,7 +16,7 @@ Note: This is an editor-only tool. The generated textures are standard engine as
 |---|---|
 | [01 Setup](01%20Setup.md) | Enable the plugin, open the panel, generate and save your first texture |
 | [02 Noise & Tiling](02%20Noise%20%26%20Tiling.md) | Perlin, Value, Worley and Voronoi, fractals, seamless tiling, Domain Warp, Adjustments and Color |
-| [03 VFX Sprites](03%20VFX%20Sprites.md) | Flare, Smoke Puff, Lightning and Shockwave for particle sprites |
+| [03 VFX Sprites](03%20VFX%20Sprites.md) | Flare, Smoke Puff, Lightning, Shockwave and Vortex for particle sprites |
 | [04 Volume Texture](04%20Volume%20Texture.md) | 3D noise, clouds and water as Volume Textures, and the 3D preview |
 | [05 Channel Packed Clouds](05%20Channel%20Packed%20Clouds.md) | Four layers in one texture, with Cloud Shape, Cloud Detail and Weather Map presets |
 | [06 Vector Field for Niagara](06%20Vector%20Field%20for%20Niagara.md) | 3D flow vectors for Niagara forces and velocity |

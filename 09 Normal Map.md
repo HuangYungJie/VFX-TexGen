@@ -11,7 +11,7 @@ Generate a tangent-space normal map from the slope of a height: any generated pa
 | Smoke Puff, Shockwave, Vortex | Sprites with a lit, three-dimensional look |
 
 ## Step 1
-Set Output Type to Normal Map. The Pattern picker becomes HEIGHT SOURCE: bright is high, dark is low.
+Set Output Type to Normal Map. The Pattern picker becomes HEIGHT SOURCE: bright is high, dark is low. Its thumbnails show the normal map each source gives.
 
 ## Step 2
 Pick the Height Source and adjust it like any other pattern. Adjustments apply to the height, so Invert turns bumps into dents.
@@ -37,6 +37,18 @@ Choose the output options:
 Generate the asset.
 * Without Height in Alpha, it is saved as a standard normal map (Normalmap compression, not sRGB). Sample it with the Normal sampler type.
 * With Height in Alpha, it is saved uncompressed so the alpha survives. Sample it as Linear Color and decode RGB with value * 2 - 1.
+
+## Normal map from a 2D texture
+A 2D Texture can also export its normal map at the same time, using the texture itself (with its adjustments) as the height.
+
+1. Set Output Type to 2D Texture and set up the texture as usual.
+2. In Output, enable Export Normal Map. The normal settings above (Strength, Blur, Puffiness, Flipbook, Flip Green, Height in Alpha) appear.
+3. Use the Texture / Normal / Lit buttons above the preview to switch between the texture, its normal map, and the lit normals.
+4. Generate. The texture (T_Generated) and its normal map (T_Generated_Normal) are saved in the output folder.
+
+Export Flow Map and Export Normal Map can be on together: one click then saves T_Generated, T_Generated_Flow and T_Generated_Normal.
+
+Use the Normal Map output type instead when you only need the normals, for example for a smoke flipbook you already have.
 
 ## Smoke flipbook example
 1. Output Type: Normal Map. Height Source: Texture Input.

@@ -21,7 +21,7 @@ Note: This is an editor-only tool. The generated textures are standard engine as
 | [05 Channel Packed Clouds](05%20Channel%20Packed%20Clouds.md) | Four layers in one texture: generated patterns or your own textures, with Cloud Shape, Cloud Detail and Weather Map presets |
 | [06 Vector Field for Niagara](06%20Vector%20Field%20for%20Niagara.md) | 3D flow vectors for Niagara forces and velocity |
 | [07 Mesh to Volume](07%20Mesh%20to%20Volume.md) | Turn a Static Mesh into a density or signed distance volume |
-| [08 Flow Map](08%20Flow%20Map.md) | 2D flow maps for water, lava, portals and UV distortion, or a flow map exported with a 2D texture |
+| [08 Flow Map](08%20Flow%20Map.md) | 2D flow maps for water, lava, portals and UV distortion, from your own texture, or exported with a 2D texture |
 | [09 Normal Map](09%20Normal%20Map.md) | Normal maps from any pattern or your own texture, including smoke flipbooks, or exported with a 2D texture |
 
 ## Requirements

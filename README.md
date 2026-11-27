@@ -1,7 +1,7 @@
 <img width="1920" height="1080" alt="Cover" src="Images/Cover.jpg" />
 
 # VFX-TexGen
-An editor-only C++ tool that generates VFX textures directly inside Unreal Engine. Pick an Output Type and a Pattern, adjust it with a live 2D/3D preview, and save it as a ready-to-use Texture or Volume Texture asset. It covers tileable noise, VFX sprites, volumetric cloud noise, flow maps and Niagara vector fields.
+An editor-only C++ tool that generates VFX textures directly inside Unreal Engine. Pick an Output Type and a Pattern, adjust it with a live 2D/3D preview, and save it as a ready-to-use Texture or Volume Texture asset. It covers tileable noise, VFX sprites, volumetric cloud noise, flow maps, normal maps and Niagara vector fields.
 
 Note: This is an editor-only tool. The generated textures are standard engine assets, so they don't need the plugin at runtime and add no cost to your shipped game.
 
@@ -9,7 +9,7 @@ Note: This is an editor-only tool. The generated textures are standard engine as
 [VFX TexGen](link)
 
 ## Youtube Demo/Tutorial
-[Demo](link) | [Tutorial 01 Setup](link) | [Tutorial 02 Noise & Tiling](link) | [Tutorial 03 VFX Sprites](link) | [Tutorial 04 Volume Texture](link) | [Tutorial 05 Channel Packed Clouds](link) | [Tutorial 06 Vector Field for Niagara](link) | [Tutorial 07 Mesh to Volume](link) | [Tutorial 08 Flow Map](link) |
+[Demo](link) | [Tutorial 01 Setup](link) | [Tutorial 02 Noise & Tiling](link) | [Tutorial 03 VFX Sprites](link) | [Tutorial 04 Volume Texture](link) | [Tutorial 05 Channel Packed Clouds](link) | [Tutorial 06 Vector Field for Niagara](link) | [Tutorial 07 Mesh to Volume](link) | [Tutorial 08 Flow Map](link) | [Tutorial 09 Normal Map](link) |
 
 ## Documentation
 | Page | What it covers |
@@ -22,6 +22,7 @@ Note: This is an editor-only tool. The generated textures are standard engine as
 | [06 Vector Field for Niagara](06%20Vector%20Field%20for%20Niagara.md) | 3D flow vectors for Niagara forces and velocity |
 | [07 Mesh to Volume](07%20Mesh%20to%20Volume.md) | Turn a Static Mesh into a density or signed distance volume |
 | [08 Flow Map](08%20Flow%20Map.md) | 2D flow maps for water, lava, portals and UV distortion, or a flow map exported with a 2D texture |
+| [09 Normal Map](09%20Normal%20Map.md) | Normal maps from any pattern or your own texture, including smoke flipbooks |
 
 ## Requirements
 * Unreal Engine 5.8

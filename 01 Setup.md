@@ -19,6 +19,7 @@ In Setup, choose the Output Type, then the Pattern (or Vector Source).
 | Channel Packed | A different pattern in each of R, G, B and A, in 2D or 3D |
 | Vector Field | 3D flow vectors in RGB, for Niagara |
 | Flow Map | 2D flow directions in RG, for flow materials |
+| Normal Map | Normals from the slope of a pattern or your own texture, with flipbook support |
 
 ## Step 4
 Adjust the settings. The preview on the right updates as you edit.

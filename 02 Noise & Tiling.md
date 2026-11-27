@@ -55,4 +55,3 @@ Value in Alpha also writes the value into the alpha channel.
 | G8 (grayscale 8-bit) | Smallest; one channel masks |
 | RGBA 16-bit float (HDR) | Highest precision, no banding |
 
-<img width="1920" height="1080" alt="Worley" src="Images/Noise_Worley.png" />

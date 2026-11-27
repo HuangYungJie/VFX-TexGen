@@ -10,7 +10,7 @@ Generate a 2D flow map: the flow direction is stored in R (X) and G (Y), with 0.
 | Vortex | Spin around Field Center, with Inflow toward it |
 | Radial | Push out from or pull toward Field Center |
 | Directional | Uniform flow in one direction |
-| Gradient | Follows the slope of any other pattern |
+| Gradient | Follows the slope of any other pattern, including your own texture (Texture Input) |
 
 ## Step 1
 Set Output Type to Flow Map and choose a Vector Source.
@@ -36,6 +36,22 @@ Generate the asset, then use it in a flow material:
 1. Sample the flow map, take RG, and decode it to -1 to 1.
 2. Offset the UVs of your main texture by flow * time, using two phases half a cycle apart (Frac(Time) and Frac(Time + 0.5)).
 3. Blend the two samples with a triangle wave, so the reset of each phase is hidden.
+
+## Flow map from a 2D texture
+A 2D Texture can export a matching flow map at the same time, with the flow following the texture's own shape. Use it for lava running down a noise heightmap, energy circling a rune, or flow pushing out of a shockwave ring.
+
+1. Set Output Type to 2D Texture and set up the texture as usual.
+2. In Output, enable Export Flow Map.
+3. Choose the Flow Direction:
+   * Downhill (bright to dark): like water running down a heightmap.
+   * Uphill (dark to bright): gathering into the bright areas.
+   * Around (clockwise / counter-clockwise): along the contours, circling the bright areas.
+4. Set Flow Strength, and Flow Turbulence to add swirl on top. Flow Format and Flip Green (Y) work as above.
+5. Generate. Both assets are saved in the output folder: the texture (T_Generated) and its flow map (T_Generated_Flow).
+
+The preview shows the exported flow as arrows over the texture. The flow follows what you see: with Invert on, Downhill still runs from the visible bright areas to the dark ones. The slope is measured over a short distance relative to Frequency, so the flow follows the broad shape rather than the finest noise detail.
+
+Texture Input works here too: use your own heightmap or mask as the 2D Texture to get a flow map that follows it.
 
 ## Note
 * Blue is always 0 and the texture is saved as data (no sRGB, no block compression).

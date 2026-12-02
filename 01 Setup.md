@@ -10,6 +10,7 @@ Enable the plugin in Edit > Plugins: search for VFX TexGen, tick it and restart 
 
 ## Step 2
 Open the panel from the main menu: Tools > VFX TexGen. You can dock the tab anywhere, like any other editor tab.
+<img width="626" height="851" alt="Screenshot 2026-12-02 102128" src="https://github.com/user-attachments/assets/577e2ab9-07a0-410b-aa63-9211c3c4012a" />
 
 ## Step 3
 In Setup, choose the Output Type, then the Pattern (or Vector Source).

@@ -9,7 +9,7 @@ Note: This is an editor-only tool. The generated textures are standard engine as
 [VFX TexGen](https://www.fab.com/portal/listings/2e162015-d74b-407f-9fe8-46743b10fbeb/)
 
 ## Youtube Demo/Tutorial
-//[Demo](link) | [Tutorial 01 Setup](https://youtu.be/QvHTdGH3Je4) 
+[Demo](link) | [Tutorial 01 Setup](https://youtu.be/QvHTdGH3Je4) 
 
 ## Documentation
 | Page | What it covers |

@@ -1,7 +1,9 @@
+
 # 01 Setup
 VFX TexGen is a panel inside the Unreal Editor. You pick what kind of texture you want, adjust the pattern with a live preview, and save it as a normal Texture or Volume Texture asset in your project.
 
-<img width="1251" height="673" alt="image" src="https://github.com/user-attachments/assets/9a2249dc-a043-4cb4-8940-c553d3499e75" />
+
+<img width="1331" height="673" alt="Screenshot 2026-12-02 100626" src="https://github.com/user-attachments/assets/5b4140a1-3a80-4835-9982-cfe98bdcd8af" />
 
 ## Step 1
 Enable the plugin in Edit > Plugins: search for VFX TexGen, tick it and restart the editor.
